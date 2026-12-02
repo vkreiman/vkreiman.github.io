@@ -14,6 +14,7 @@ This course covers the main mathematical methods and techniques of probability t
 
 ## Assignments
 
+* [Homework 27](homework/hw27.html): The Normal Distribution
 * [Homework 26](homework/hw26.html): The Standard Normal Distribution
 * [Homework 25](homework/hw25.html): The Exponential Distribution
 * [Homework 24](homework/hw24.html): The Poisson Distribution
